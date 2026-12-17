@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Register your interest in TECHFEST 2027, 12–14 March in Hyderabad, India.">
+  <title>Register — TECHFEST 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="TECHFEST 2027 home"><span class="brand-mark">T<span>F</span></span><span class="brand-name">TECHFEST<span>2027</span></span></a>
+      <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation">
+      <label class="menu-button" for="menu-toggle" aria-label="Open navigation menu"><span></span><span></span></label>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="index.html#about">About</a><a href="schedule.html">Schedule</a><a href="speakers.html">Speakers</a><a class="button button-small nav-register active-register" href="register.html" aria-current="page">Register <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero registration-hero">
+      <div class="container page-hero-content">
+        <p class="eyebrow eyebrow-light"><span class="live-dot"></span> 12–14 MARCH 2027 · HYDERABAD</p>
+        <h1>Your place in<br><span>what's next.</span></h1>
+        <p>Tell us a little about yourself and we'll help get your TECHFEST experience started.</p>
+        <div class="page-hero-bottom"><span>THREE DAYS OF IDEAS IN MOTION</span><span>HITEX EXHIBITION CENTER</span></div>
+      </div>
+    </section>
+    <section class="registration-section section-pad">
+      <div class="container registration-layout">
+        <aside class="registration-aside">
+          <p class="eyebrow eyebrow-light">YOUR NEXT CHAPTER STARTS HERE</p>
+          <h2>Come curious.<br>Leave <span class="serif-accent">connected.</span></h2>
+          <p>Meet the people shaping what's next, find your next big idea, and make three days in Hyderabad count.</p>
+          <div class="registration-detail"><span>WHEN</span><strong>12–14 March 2027</strong></div>
+          <div class="registration-detail"><span>WHERE</span><strong>HITEX Exhibition Center<br>Hyderabad, India</strong></div>
+          <div class="registration-aside-note"><span>✳</span> Great ideas start with showing up.</div>
+        </aside>
+        <div class="registration-form-wrap">
+          <div class="registration-form-heading"><p class="eyebrow"><span class="eyebrow-mark">01</span> ATTENDEE DETAILS</p><h2>Save your <span class="serif-accent">seat.</span></h2><p>Fields marked <span class="required-mark">*</span> are required.</p></div>
+          <form class="registration-form" action="mailto:hello@techfest2027.in" method="post" enctype="text/plain">
+            <div class="form-row">
+              <div class="form-field"><label for="first-name">First name <span class="required-mark">*</span></label><input id="first-name" name="First name" type="text" autocomplete="given-name" placeholder="e.g. Alex" required></div>
+              <div class="form-field"><label for="last-name">Last name <span class="required-mark">*</span></label><input id="last-name" name="Last name" type="text" autocomplete="family-name" placeholder="e.g. Morgan" required></div>
+            </div>
+            <div class="form-field"><label for="email">Email address <span class="required-mark">*</span></label><input id="email" name="Email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+            <div class="form-row">
+              <div class="form-field"><label for="organization">Company or organization</label><input id="organization" name="Organization" type="text" autocomplete="organization" placeholder="Where you work or study"></div>
+              <div class="form-field"><label for="role">Your role</label><input id="role" name="Role" type="text" placeholder="e.g. Product designer"></div>
+            </div>
+            <fieldset class="form-field form-options">
+              <legend>Choose your pass <span class="required-mark">*</span></legend>
+              <label class="choice-card"><input type="radio" name="Pass" value="Full festival pass" required><span><strong>Full festival pass</strong><small>All three days · March 12–14</small></span><b>3 DAYS</b></label>
+              <label class="choice-card"><input type="radio" name="Pass" value="One-day pass" required><span><strong>One-day pass</strong><small>Join us for a day of your choice</small></span><b>1 DAY</b></label>
+            </fieldset>
+            <fieldset class="form-field form-options">
+              <legend>What are you excited to explore?</legend>
+              <div class="interest-grid">
+                <label class="check-option"><input type="checkbox" name="Interest" value="Artificial intelligence"><span>Artificial intelligence</span></label>
+                <label class="check-option"><input type="checkbox" name="Interest" value="Machine learning"><span>Machine learning</span></label>
+                <label class="check-option"><input type="checkbox" name="Interest" value="Cloud computing"><span>Cloud computing</span></label>
+                <label class="check-option"><input type="checkbox" name="Interest" value="Cybersecurity"><span>Cybersecurity</span></label>
+                <label class="check-option"><input type="checkbox" name="Interest" value="Web development"><span>Web development</span></label>
+                <label class="check-option"><input type="checkbox" name="Interest" value="Data science"><span>Data science</span></label>
+              </div>
+            </fieldset>
+            <div class="form-field"><label for="accessibility">Anything we can do to make your visit easier?</label><textarea id="accessibility" name="Accessibility or dietary requests" rows="3" placeholder="Accessibility or dietary requests (optional)"></textarea></div>
+            <label class="check-option consent-option"><input type="checkbox" name="Updates" value="Yes, email me event updates"><span>I'd like to receive occasional TECHFEST updates by email.</span></label>
+            <button class="button button-primary form-submit" type="submit">Send registration request <span aria-hidden="true">↗</span></button>
+            <p class="form-note">Submitting opens your email app to send your request to hello@techfest2027.in. Your details are not stored on this website.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark">T<span>F</span></span><span class="brand-name">TECHFEST<span>2027</span></span></a><p>Ideas in motion.<br>People moving forward.</p><div class="social-links"><a href="https://www.linkedin.com/" aria-label="LinkedIn">in</a><a href="https://www.instagram.com/" aria-label="Instagram">ig</a><a href="https://www.youtube.com/" aria-label="YouTube">yt</a></div></div>
+      <div class="footer-column"><h3>EXPLORE</h3><a href="index.html#about">About the festival</a><a href="schedule.html">Schedule</a><a href="speakers.html">Speakers</a><a href="register.html">Register</a></div>
+      <div class="footer-column"><h3>GET IN TOUCH</h3><a href="mailto:hello@techfest2027.in">hello@techfest2027.in</a><p>HITEX Exhibition Center<br>Hyderabad, Telangana, India</p></div>
+      <div class="footer-map"><iframe title="Map showing HITEX Exhibition Center in Hyderabad" src="https://maps.google.com/maps?q=HITEX%20Exhibition%20Center%20Hyderabad&t=&z=13&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><a href="https://maps.google.com/?q=HITEX+Exhibition+Center+Hyderabad" target="_blank" rel="noopener noreferrer">FIND THE VENUE <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2027 TECHFEST. MADE FOR WHAT'S NEXT.</span><a href="#top">BACK TO TOP ↑</a></div>
+  </footer>
+</body>
+</html>
